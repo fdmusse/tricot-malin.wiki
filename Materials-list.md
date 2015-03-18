@@ -28,9 +28,9 @@
 ## Tissus Anti-statiques ##
 
 **Quantity:** 2 meters per t-shirt
-
+**Color:** black
   * [Acheter-du-tissu.com](http://www.acheter-du-tissu.com/doublure-antistatique-,fr,4,ref-DBQ1.cfm)
-  * [ ](http://www.les-coupons-de-saint-pierre.fr/fr/doublures/2692-doublure-bemberg-au-metre.html#/bemberg-noir)
+  * [Les-coupons-de-saint-pierre.fr](http://www.les-coupons-de-saint-pierre.fr/fr/doublures/2692-doublure-bemberg-au-metre.html#/bemberg-noir)
 
 ## Biomedic Sensors ##
 
