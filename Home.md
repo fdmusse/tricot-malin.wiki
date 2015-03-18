@@ -1,1 +1,3 @@
-Welcome to the tricot-malin wiki!
+Tricot Malin (smart sweater in French) is a smart t-shirt that makes it possible to interact with the digital environment that surround us through the use of simple gestures.
+
+To capture and identify the wearer's movements, the initial prototype will make use of inertial measurement units, whose outputs will be used as inputs of a movement detection algorithm being executed in an Arduino microcontroller board. When a gesture is identified, its corresponding action is then passed by Bluetooth to a server running openHAB, a software that offers a uniform interface for home automation. The devices or systems which we desire to control are configured and integrated into this software.
