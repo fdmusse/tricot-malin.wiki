@@ -7,7 +7,7 @@
 
 ## Inertial Measurement Unit - LSM9DS0 ##
 
-** 2 per t-shirt **
+**Quantity:** 2 per t-shirt
 
   * [Lextronic](http://www.lextronic.fr/P34496-module-accelero--gyro--magneto-9-axes.html): € 28,06
   * [Sparkfun](https://www.sparkfun.com/products/12636)
@@ -27,22 +27,22 @@
 
 ## Tissus Anti-statiques ##
 
-**2 meters per t-shirt**
+**Quantity:** 2 meters per t-shirt
 
-  * [Acheter-du-tissu.com](http://www.acheter-du-tissu.com/doublure-antistatique-,fr,4,ref-DBQ1.cfm): 2
+  * [Acheter-du-tissu.com](http://www.acheter-du-tissu.com/doublure-antistatique-,fr,4,ref-DBQ1.cfm)
 
-## Capteurs biomédicaux ##
+## Biomedic Sensors ##
 
   * [PS25201B - mouser.fr](http://www.mouser.fr/ProductDetail/Plessey-Semiconductors/PS25201B/?qs=sGAEpiMZZMt1hNLluIiMi%2fhsyZv51UCJ57JjklNZWoo=)
 
-## Boutons Pression - 8mm ##
+## Snap Fasteners - 8mm ##
 
   * [Canevas.com](http://www.canevas.com/A-23595-boutons-pression-mini-8mm-argent.aspx)
   * [Rascol.com](http://www.rascol.com/mercerie/couture/boutons-pression/9191-boutons-pression-anorak-argent-avec-outil-8-mm.php)
 
 ## Connectors ##
 
-  * [Fils conducteurs élastiques](http://www.ohmatex.dk/?product=elastics)
+  * [Conductive elastic ribbon](http://www.ohmatex.dk/?product=elastics)
 
 ## T-shirt ##
 
