@@ -25,9 +25,9 @@
   * [RedBear Lab Store](http://store.redbearlab.com/products/blemini): $24.90
   * [Exp-Tech.de](http://www.exp-tech.de/redbearlab-bluetooth-4-0-low-energy-ble-mini?___store=en&___from_store=de): €24,90 (German store)
 
-## Tissus Anti-statiques ##
+## Anti-static fabric ##
 
-**Quantity:** 2 meters per t-shirt
+**Quantity:** 2 meters per t-shirt  
 **Color:** black
   * [Acheter-du-tissu.com](http://www.acheter-du-tissu.com/doublure-antistatique-,fr,4,ref-DBQ1.cfm)
   * [Les-coupons-de-saint-pierre.fr](http://www.les-coupons-de-saint-pierre.fr/fr/doublures/2692-doublure-bemberg-au-metre.html#/bemberg-noir)
