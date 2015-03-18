@@ -13,10 +13,9 @@
 ## USB to Serial Board ##
 
   * [Lextronic](http://www.lextronic.fr/P27186-platine-lilypad-ftdi---5v.html)
+  * [Sparkfun](https://www.sparkfun.com/products/10275)
 
-## Module Bluetooth ##
-
-### RedBear BLE Mini ###
+## Module Bluetooth: RedBear BLE Mini ##
 
 **[Module description](http://redbearlab.com/blemini)**
 
