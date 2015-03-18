@@ -12,7 +12,7 @@
 
 ## USB to Serial Board ##
 
-  * [Sparkfun](https://www.sparkfun.com/products/10275)
+  * [Lextronic](http://www.lextronic.fr/P27186-platine-lilypad-ftdi---5v.html)
 
 ## Module Bluetooth ##
 
@@ -23,14 +23,6 @@
   * [Snootlab](http://snootlab.com/redbearlab/847-ble-mini-fr.html): 32,00 € (delivery in 10 days)
   * [RedBear Lab Store](http://store.redbearlab.com/products/blemini): $24.90
   * [Exp-Tech.de](http://www.exp-tech.de/redbearlab-bluetooth-4-0-low-energy-ble-mini?___store=en&___from_store=de): €24,90 (German store)
-
-### RedBear BLE Nano Kit ###
-
-**[Module description](http://redbearlab.com/blenano)**
-
-  * [RedBear Lab Store](http://store.redbearlab.com/products/blenano): $39.90
-  * [Arduino Store](http://store.arduino.cc/product/E000060): €31.50 + VAT
-  * [Exp-Tech.de](http://www.exp-tech.de/redbearlab-ble-nano-mk20-usb-board-ble-nano-kit): €35.90 (German site)
 
 ## Tissus Anti-statiques ##
   * [Acheter-du-tissu.com](http://www.acheter-du-tissu.com/doublure-antistatique,fr,3,280.cfm) (quantity, which one?)
