@@ -11,3 +11,7 @@ Tricot Malin features a [inertial measurement unit](http://en.wikipedia.org/wiki
 * [LSM9DS0 datasheet](https://cdn.sparkfun.com/assets/f/6/1/f/0/LSM9DS0.pdf)
 * [Breakbout board library at GitHub](https://github.com/sparkfun/LSM9DS0_Breakout)
 
+## Other Links
+
+* [IMUs sold by SparkFun](https://www.sparkfun.com/categories/160)
+* [Accelerometer, Gyro and IMU Buying Guide by SparkFun](https://www.sparkfun.com/pages/accel_gyro_guide)
