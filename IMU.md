@@ -1,4 +1,4 @@
-# Intertial Measurement Unit
+# Inertial Measurement Unit
 
 Tricot Malin features a [inertial measurement unit](http://en.wikipedia.org/wiki/Inertial_measurement_unit) (IMU) in each arm in order to detect the wearer's gestures and movements. The chosen component for the project is a breakout board sold by Sparkfun featuring the LSM9DS0 integrated circuit made by ST, which is a 9 [degrees of freedom](http://en.wikipedia.org/wiki/Degrees_of_freedom_%28mechanics%29) (DoF) IMU in a single chip.
 
