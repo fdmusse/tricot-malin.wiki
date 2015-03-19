@@ -47,11 +47,8 @@ We would also have to think about how would we deal with the other components at
 
 # Movement detection #
 
-  * [Inertial measurement unit on Wikipedia](http://en.wikipedia.org/wiki/Inertial_measurement_unit)
   * [Inertial navigation system on Wikipedia](http://en.wikipedia.org/wiki/Inertial_navigation_system)
   * [Dead reckoning on Wikipedia](http://en.wikipedia.org/wiki/Dead_reckoning)
-  * [Accelerometer, Gyro and IMU Buying Guide by SparkFun](https://www.sparkfun.com/pages/accel_gyro_guide)
-  * [IMUs sold by SparkFun](https://www.sparkfun.com/categories/160)
   * [What is Degrees Of Freedom on Arduino website](http://playground.arduino.cc/Main/WhatIsDegreesOfFreedom6DOF9DOF10DOF11DOF)
   * [DOF modules on Arduino website](http://playground.arduino.cc/Main/InterfacingWithHardware#DOF): section for multiple sensors combined into a "Degrees Of Freedom" sensor or module
   * [Guide to gyro and accelerometer with Arduino including Kalman filtering](http://forum.arduino.cc/index.php/topic,58048.0.html)
