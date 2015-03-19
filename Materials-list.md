@@ -12,6 +12,10 @@
   * [Lextronic](http://www.lextronic.fr/P34496-module-accelero--gyro--magneto-9-axes.html): € 28,06
   * [Sparkfun](https://www.sparkfun.com/products/12636)
 
+### Logic level converter (5V to 3.3V)
+
+* [Lextronic](http://www.lextronic.fr/P29625-module-convertisseur-logique-bidirectionnel.html)
+
 ## USB to Serial FTDI Board ##
 
   * [Lextronic](http://www.lextronic.fr/P27186-platine-lilypad-ftdi---5v.html)
