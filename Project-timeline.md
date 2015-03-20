@@ -11,4 +11,7 @@ This week we did a brainstorming in order to find out what are the best componen
 * T-shirt contains electrostatic material(that will not affect electronic components)
 
 ## #Week 3
+As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the openhab runtime core.
+ Let's take a look of our Arduino first tests:   
+*-----TO BE DONE -----
 
