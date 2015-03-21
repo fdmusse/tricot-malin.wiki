@@ -14,5 +14,5 @@ This week we did a brainstorming in order to find out what are the best componen
 As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the openhab runtime core.
 
 ### Some research - _electrocardiogram sensors_
- * During this project we will talk a lot about
+ * During this project we will talk a lot about about sensors and other components, but now we will turn our attention to electrocardiogram sensors. We will often refer to them as **ECG sensors** .
 
