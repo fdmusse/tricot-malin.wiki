@@ -20,8 +20,10 @@ During this project we will talk a lot about about sensors and other components,
 
 An ECG sensor measures the electric potential emitted by the heart. In this way, it is capable to offer information about heart frequencies(known as cardiac rhythm). By intercepting the electrical activity from the heart muscle, the ECG sensor can provide precise data about the interval between two heart beats.
 
-##### ECG sensors and our t-shirt:
-For our t-shirt we chose a product from **Plessey Semiconductors**(see images below). 
+##### Cardiac rhythm measurement using ECG
 
-![ECG](https://drive.google.com/file/d/0B4cc4KD86eHeZExndGlMUnhSSnM/view?usp=sharing)
+##### ECG sensors and our t-shirt:
+For **Tricot Malin** we chose an ECG sensor proposed by **Plessey Semiconductors**(see image below). 
+
+![ECG sensor](http://www.mouser.fr/images/plesseysemiconductors/lrg/PS25203B.jpg)
 
