@@ -14,8 +14,10 @@ This week we did a brainstorming in order to find out what are the best componen
 As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the openhab runtime core.
 
 #### Some research - _electrocardiogram sensors_
-During this project we will talk a lot about about sensors and other components, but now we will turn our attention to electrocardiogram sensors. We will often refer to them as **ECG sensors**.
+During this project we will talk a lot about about sensors and other components, but now we will turn our attention to electrocardiogram sensors. Here, we will often refer to them as **ECG sensors**.
 
 ##### How do ECG sensors work?
-An ECG sensor measures the electric potential emitted by the heart. In this way, it is capable to provide information about heart frequencies(known as cardiac rhythm) and also about the interval between two heart beats.
+
+An ECG sensor measures the electric potential emitted by the heart. In this way, it is capable to offer information about heart frequencies(known as cardiac rhythm). By intercepting the electrical activity from the heart muscle, the ECG sensor can provide precise data about the interval between two heart beats.
+
 ##### How we will integrate them in our t-shirt?
