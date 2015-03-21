@@ -13,5 +13,6 @@ This week we did a brainstorming in order to find out what are the best componen
 ## #Week 3
 As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the openhab runtime core.
 
-# ECG research
+### Some research - _electrocardiogram sensors_
+ * During this project we will talk a lot about
 
