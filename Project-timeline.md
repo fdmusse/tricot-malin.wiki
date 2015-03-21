@@ -23,4 +23,5 @@ An ECG sensor measures the electric potential emitted by the heart. In this way,
 ##### ECG sensors and our t-shirt:
 For our t-shirt we chose a product from **Plessey Semiconductors**(see images below). 
 
+![ECG](https://drive.google.com/file/d/0B4cc4KD86eHeZExndGlMUnhSSnM/view?usp=sharing)
 
