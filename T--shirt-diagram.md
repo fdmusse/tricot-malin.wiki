@@ -4,7 +4,7 @@
 ![](https://github.com/fdmusse/tricot-malin/blob/master/diagram/t-shirt_front.png)
 
 # back view without cabling
-![](https://github.com/fdmusse/tricot-malin/blob/master/diagram/t-shirt_back.png)
+![](https://github.com/fdmusse/tricot-malin/blob/master/diagram/t-shirt_back2.png)
 
 # back view with cabling
-![](https://github.com/fdmusse/tricot-malin/blob/master/diagram/t-shirt_back2.png)
+![](https://github.com/fdmusse/tricot-malin/blob/master/diagram/t-shirt_back.png)
