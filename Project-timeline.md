@@ -22,9 +22,9 @@ An ECG sensor measures the electric potential emitted by the heart. In this way,
 
 ##### ECG: measures and interpretation
 An electrocardiogram can be examined by following the repeating cycle of three electrical entities:
-* P wave or _atrial depolarization_
-* QRS complex _or ventricular depolarization_
-* T wave or _ventricular re-polarization_
+* **P wave** or _atrial depolarization_
+* **QRS complex** _or ventricular depolarization_
+* **T wave** or _ventricular re-polarization_
 
 ![Schematic representation of normal ECG (source: wikipedia)](http://upload.wikimedia.org/wikipedia/commons/3/34/EKG_Complex_en.svg)
 
