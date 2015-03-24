@@ -31,6 +31,10 @@ An electrocardiogram can be examined by following the repeating cycle of three e
 A P-QRS-T sequence (see figure above) is also known as a _heart-beat_ and it consists of an atrial contraction and relaxation, followed by ventricular contraction and relaxation.  ECG measures the **cardiac cycle** from one R wave to the next R wave.
 
 ##### Determine heart rate
+ECGs can determine two types of heart rates: 
+* **Atrial rate** - provided by the frequency of P waves
+* **Ventricular rate** -  provided by the frequency of the QRS complex
+
 
 ##### Determine cardiac rhythm
 
