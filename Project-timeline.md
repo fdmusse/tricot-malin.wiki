@@ -23,10 +23,12 @@ An ECG sensor measures the electric potential emitted by the heart. In this way,
 ##### ECG: measures and interpretation
 An electrocardiogram can be examined by following the repeating cycle of three electrical entities:
 * **P wave** or _atrial depolarization_
-* **QRS complex** _or ventricular depolarization_
+* **QRS complex** _or ventricular depolarization_ (that contains a combination between Q waves, R waves and S waves)
 * **T wave** or _ventricular re-polarization_
 
-![Schematic representation of normal ECG (source: wikipedia)](http://upload.wikimedia.org/wikipedia/commons/3/34/EKG_Complex_en.svg)
+![Schematic representation of normal ECG (source: wikipedia)](http://upload.wikimedia.org/wikipedia/commons/9/9e/SinusRhythmLabels.svg)
+
+A P-QRS-T sequence (see figure above) is also known as a _heart-beat_ and it consists of an atrial contraction and relaxation, followed by ventricular contraction and relaxation.  ECG measures the **cardiac cycle** from one R wave to the next R wave.
 
 ##### Determine heart rate
 
