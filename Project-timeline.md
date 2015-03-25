@@ -17,4 +17,6 @@ As we already ordered most of the components and the materials for the t-shirt, 
 During this project we will talk a lot about about sensors and other components, but now we will turn our attention to electrocardiogram sensors. We will often refer to them as **ECG sensors**.
 See [here](https://github.com/fdmusse/tricot-malin/wiki/ECGs) more details about how ECGs can determine the heart rate and the cardiac rhythm. 
 
+#### Inertial Measurement Unit(IMU)
+//TBD
 ## Week 4
