@@ -15,3 +15,12 @@ Tricot Malin features a [inertial measurement unit](http://en.wikipedia.org/wiki
 
 * [IMUs sold by SparkFun](https://www.sparkfun.com/categories/160)
 * [Accelerometer, Gyro and IMU Buying Guide by SparkFun](https://www.sparkfun.com/pages/accel_gyro_guide)
+
+## MPU-6050
+
+ * [MPU-6050 on Arduino Playground](http://playground.arduino.cc/Main/MPU-6050)
+ * [I2C DevLib Code for MPU-6050](https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050)
+ * [MPU-6050 board by OpenJumper](http://www.openjumper.com/mpu6050/)
+ * [MPU-6050 at I2C DevLib](http://www.i2cdevlib.com/devices/mpu6050#source)
+ * [Sketch to calculate MPU-6050 offsets](http://www.i2cdevlib.com/forums/topic/96-arduino-sketch-to-automatically-calculate-mpu6050-offsets/)
+ * [MPU-6050 forums at I2C Dev Lib Forums](http://www.i2cdevlib.com/forums/forum/2-mpu-6050-6-axis-accelerometergyroscope-invensense/)
