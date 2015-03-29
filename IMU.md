@@ -18,10 +18,9 @@ Tricot Malin features a [inertial measurement unit](http://en.wikipedia.org/wiki
 
 ## MPU-6050
 
-![MPU-6050 IMU breakout board](http://www.openjumper.com/wp-content/uploads/2013/01/mpu6050.jpg)
-
-
 While the IMUs which would be integrated in the final product hadn't arrived, a breakout board made by [OpenJumper](http://www.openjumper.com/mpu6050/) containing the [MPU-6050 IMU](http://invensense.com/mems/gyro/mpu6000.html) was used to study how an IMU works and to think about how is it possible to detect a person's movements from the data it provides.
+
+![MPU-6050 IMU breakout board](http://www.openjumper.com/wp-content/uploads/2013/01/mpu6050.jpg)
 
  * [MPU-6050 on Arduino Playground](http://playground.arduino.cc/Main/MPU-6050)
  * [I2C DevLib Code for MPU-6050](https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050)
