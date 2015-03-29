@@ -47,3 +47,4 @@ While the IMUs which would be integrated in the final product hadn't arrived, a 
  * [IMU and Complementary Filter](http://www.instructables.com/id/PCB-Quadrotor-Brushless/step14/IMU-Part-1-Sensors/)
  * [A Comparison of Complementary and Kalman Filtering](https://www.mit.bme.hu/system/files/oktatas/targyak/7206/A_comparison_of_complementary_and_kalman_filtering.pdf)
  * [Gyroscopes, Accelerometers and the Complementary Filter](https://bayesianadventures.wordpress.com/2013/10/20/gyroscopes-accelerometers-and-the-complementary-filter/)
+ * [Reading a IMU Without Kalman: The Complementary Filter](http://www.pieter-jan.com/node/11)
