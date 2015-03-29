@@ -29,6 +29,7 @@ While the IMUs which would be integrated in the final product hadn't arrived, a 
  * [Sketch to calculate MPU-6050 offsets](http://www.i2cdevlib.com/forums/topic/96-arduino-sketch-to-automatically-calculate-mpu6050-offsets/)
  * [MPU-6050 forums at I2C Dev Lib Forums](http://www.i2cdevlib.com/forums/forum/2-mpu-6050-6-axis-accelerometergyroscope-invensense/)
  * [MPU-6050 breakout board sold by SparkFun](https://www.sparkfun.com/products/11028)
+ * [MPU-6050: DMP Data from i2cdevlib](http://www.geekmomprojects.com/mpu-6050-dmp-data-from-i2cdevlib/)
 
 ## Gyroscopes
 
@@ -37,3 +38,12 @@ While the IMUs which would be integrated in the final product hadn't arrived, a 
  * [Gyro sensor checkpoints - Epson](http://www5.epsondevice.com/en/sensing_device/gyroportal/checkpoint.html)
  * [Gyroscope at Sensor Wiki](http://www.sensorwiki.org/doku.php/sensors/gyroscope)
  * [Video: MEMS Gyroscopes - ST](https://www.youtube.com/watch?v=A03AENwOVNY)
+
+## IMU Data Fusing
+
+ * [IMU Data Fusing: Complementary, Kalman, and Mahony Filter](http://www.olliw.eu/2013/imu-data-fusing/)
+ * [Kalman filter vs Complementary filter](http://robottini.altervista.org/kalman-filter-vs-complementary-filter)
+ * [The Balance Filter](https://b94be14129454da9cf7f056f5f8b89a9b17da0be.googledrive.com/host/0B0ZbiLZrqVa6Y2d3UjFVWDhNZms/filter.pdf)
+ * [IMU and Complementary Filter](http://www.instructables.com/id/PCB-Quadrotor-Brushless/step14/IMU-Part-1-Sensors/)
+ * [A Comparison of Complementary and Kalman Filtering](https://www.mit.bme.hu/system/files/oktatas/targyak/7206/A_comparison_of_complementary_and_kalman_filtering.pdf)
+ * [Gyroscopes, Accelerometers and the Complementary Filter](https://bayesianadventures.wordpress.com/2013/10/20/gyroscopes-accelerometers-and-the-complementary-filter/)
