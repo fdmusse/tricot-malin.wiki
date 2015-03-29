@@ -27,3 +27,11 @@ While the IMUs which would be integrated in the final product hadn't arrived, a 
  * [Sketch to calculate MPU-6050 offsets](http://www.i2cdevlib.com/forums/topic/96-arduino-sketch-to-automatically-calculate-mpu6050-offsets/)
  * [MPU-6050 forums at I2C Dev Lib Forums](http://www.i2cdevlib.com/forums/forum/2-mpu-6050-6-axis-accelerometergyroscope-invensense/)
  * [MPU-6050 breakout board sold by SparkFun](https://www.sparkfun.com/products/11028)
+
+## Gyroscopes
+
+ * [Gyroscope at SparkFun](https://learn.sparkfun.com/tutorials/gyroscope)
+ * [Gyroscope at Wikipedia](http://en.wikipedia.org/wiki/Gyroscope)
+ * [Gyro sensor checkpoints - Epson](http://www5.epsondevice.com/en/sensing_device/gyroportal/checkpoint.html)
+ * [Gyroscope at Sensor Wiki](http://www.sensorwiki.org/doku.php/sensors/gyroscope)
+ * [Video: MEMS Gyroscopes - ST](https://www.youtube.com/watch?v=A03AENwOVNY)
