@@ -27,5 +27,5 @@ For a simple ECG measurement only two electrodes can placed on the patient's che
 ##### ECG sensors and our t-shirt:
 For **Tricot Malin** we chose an ECG sensor proposed by **Plessey Semiconductors**(see image below). 
 
-![ECG sensor](http://www.mouser.fr/images/plesseysemiconductors/lrg/PS25203B.jpg)
+![ECG sensor](https://raw.githubusercontent.com/fdmusse/tricot-malin/master/ecg/ecgSensor.png)
 
