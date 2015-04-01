@@ -20,3 +20,11 @@ See [here](https://github.com/fdmusse/tricot-malin/wiki/ECG) more details about 
 #### Inertial Measurement Unit(IMU)
 //TBD
 ## Week 4
+
+#### Data fusion
+//TBD
+
+## Week 5
+
+#### Schematics
+//TBD
