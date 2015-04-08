@@ -32,3 +32,10 @@ See [here](https://github.com/fdmusse/tricot-malin/wiki/ECG) more details about 
 
 #### Schematics
 //TBD
+
+## Week 6
+
+#### Soldering session 
+
+![](https://drive.google.com/file/d/0B4cc4KD86eHeOUl3LWJVTVcwbE0/view?usp=sharing)
+
