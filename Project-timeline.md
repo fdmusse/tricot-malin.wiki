@@ -37,5 +37,5 @@ See [here](https://github.com/fdmusse/tricot-malin/wiki/ECG) more details about 
 
 #### Soldering session 
 
-![](https://drive.google.com/file/d/0B4cc4KD86eHeOUl3LWJVTVcwbE0/view?usp=sharing)
+![](https://lh6.googleusercontent.com/JGsEIqZJKLI_-_qdkKsa9zzk6H7U26HqzkUR-6CBSr0B0Ze5wp6T7eBSg_hMXiw9Tl3ZZEoEDcnBHnQ=w1340-h519)
 
