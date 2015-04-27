@@ -1,0 +1,19 @@
+# Introduction of LSM9DS0
+We use LSM9DS0 as IMU to mesure the movement. It houses a 3-axis accelerometer, 3-axis gyroscope, and 3-axis magnetometer – nine degrees of freedom (9DOF). Each sensor in the LSM9DS0 supports a wide range.: 
+*the accelerometer’s scale can be set to ± 2, 4, 6, 8, or 16 g 
+*the gyroscope supports ± 245, 500, and 2000 °/s 
+*the magnetometer has full-scale ranges of ± 2, 4, 8, or 12 gauss.
+
+The LSM9DS0 is equipped with a digital interface, but even that is flexible: it supports both I2C and SPI. In our project we use I2C.
+
+
+#Sensors of LSM9DS0
+The LSM9DS0 is one of only a handful of IC’s that can measure three key properties of movement – angular velocity, acceleration, and heading.
+
+*The gyroscope can measure angular velocity – that is “how fast, and along which axis, am I rotating?” Angular velocities are measured in degrees per second – usually abbreviated to DPS or °/s. The LSM9DS0 can measure up to ± 2000 DPS, though that scale can also be set to either 245 or 500 DPS to get a finer resolution.
+
+*The accelerometer measures acceleration, which indicates how fast velocity is changing – “how fast am I speeding up or slowing down?” Acceleration is usually either measured in m/s2 (meters per second per second) or g’s (gravities [about 9.8 m/s2]). If an object is sitting motionless it feels about 1 g of acceleration towards the ground (assuming that ground is on earth, and the object is near sea-level). The LSM9DS0 measures its acceleration in g’s, and its scale can be set to either ± 2, 4, 6, 8, or 16_g_.
+
+*the magnetometer, which measures the power and direction of magnetic fields. Though they’re not easily visible, magnetic fields exist all around us – whether you’re holding a tiny ferromagnet or feeling an attraction to Earth’s magnetic field. The LSM9DS0 measures magnetic fields in units of gauss (Gs), and can set its measurement scale to either ± 2, 4, 8, or 12 Gs.
+
+
