@@ -19,3 +19,14 @@ The LSM9DS0 is one of only a handful of IC’s that can measure three key proper
 # Data of sensors
 ![](https://cdn.sparkfun.com/assets/8/b/b/4/5/9DOF-3axes.png)
 The LSM9DS0 measures each of these movement properties in three dimensions. That means it produces nine pieces of data: acceleration in x/y/z, angular rotation in x/y/z, and magnetic force in x/y/z. On the breakout board, the z-axis runs normal to the PCB, the y-axis runs parallel to the short edge, and the x-axis is parallel to the long edge. Each axis has a positive and negative direction as well, noted by the direction of the arrow on the label. 
+
+#Configuration pins for I2C
+CSG, CSXM, SDOG, SDOXM, SCL, and SDA are all used for the I2C and SPI interfaces. The function of these pins depends upon which of the two interfaces you’re using.
+
+If you’re using using I2C here’s how you might configure these pins:
+
+* Pull CSG and CSXM HIGH. This will set both the gyro and accel/mag to I2C mode.
+* Set SDOG and SDOXM either HIGH or LOW. These pins set the I2C address of the gyro and accel/mag sensors.
+* Connect SCL to your microcontroller’s SCL pin.
+* Connect SDA to your microcontroller’s SDA pin.
+* The board has a built-in 10kΩ pull-up resistor on both SDA and SCL lines. If that value is too high, you can add a second 10kΩ resistor in parallel to divide the pull-up resistance to about 5kΩ.
