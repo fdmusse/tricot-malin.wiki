@@ -39,7 +39,7 @@ While the IMUs which would be integrated in the final product hadn't arrived, a 
  * [Gyroscope at Sensor Wiki](http://www.sensorwiki.org/doku.php/sensors/gyroscope)
  * [Video: MEMS Gyroscopes - ST](https://www.youtube.com/watch?v=A03AENwOVNY)
 
-## IMU Data Fusing
+## IMU Data Fusion
 
 The objective is using the data provided by an IMU to measure the angular position of an object. Theoretically, we could use either the gyroscopes or the accelerometers of the IMU individually to determinate it, but we will see that different problems introduced by each type of sensor will make it necessary to combine them to obtain a proper result.
 
