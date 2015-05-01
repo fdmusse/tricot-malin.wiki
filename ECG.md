@@ -35,3 +35,8 @@ The solid state ECG sensor PS25201B  from **Plessey Semiconductors** that we use
 ECG signal at the surface of the skin is 1mV p-p. The figure below represents a differential measurement of body (skin) surface potential in order to produce an ECG trace:
 
 ![](http://i.imgur.com/ZjzABYJ.png)
+
+In the next figure we present you a comparison between two vectors from a pair of EPIC sensors (top) and two conventional Ag/AgCl  electrodes (bottom) :
+
+![](http://i.imgur.com/PyDZNpY.png) 
+
