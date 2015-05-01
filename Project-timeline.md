@@ -41,5 +41,7 @@ The idea is then [combining both measures](http://en.wikipedia.org/wiki/Sensor_f
 
 #### Soldering session 
 
-![](https://lh6.googleusercontent.com/JGsEIqZJKLI_-_qdkKsa9zzk6H7U26HqzkUR-6CBSr0B0Ze5wp6T7eBSg_hMXiw9Tl3ZZEoEDcnBHnQ=w1340-h519)
+After receiving a good part of the components ([IMUs](https://github.com/fdmusse/tricot-malin/wiki/IMU#lsm9ds0-breakout-board), Bluetooth module, FTDI board) for our prototype, we went on to solder the required pins. We also got two [JeeNode v6](http://jeelabs.net/projects/hardware/wiki/JeeNode) boards since they run at the same internal voltage (3.3 V) of the IMUs, contrarily to the other boards we have. We we'll use them temporarily until the LilyPads arrive. They came disassembled, so we had to solder all the boards' components.
+
+![Soldering session](http://i.imgur.com/BLQaNbS.png)
 
