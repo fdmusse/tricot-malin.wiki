@@ -34,4 +34,4 @@ A single electrocardiogram sensor can be able to read the electric potential, bu
 The solid state ECG sensor PS25201B  from **Plessey Semiconductors** that we use for our smart t-shirt has an ultra  high impedance. Its resolution is as good or even better than the ordinary wet electrodes. It has a large coupling capacitance to the body (around 250pF), which means that its internal electrometer can be used in differential mode to recover true surface potential ECG signals from the surface of the skin. A typical 
 ECG signal at the surface of the skin is 1mV p-p. The figure below represents a differential measurement of body (skin) surface potential in order to produce an ECG trace. 
 
-![]([http://i.imgur.com/ZjzABYJ.png])
+![](http://i.imgur.com/ZjzABYJ.png)
