@@ -24,8 +24,10 @@ We got our first contact with an IMU, even though its model is not the one that 
 
 ## Week 4
 
-#### Data fusion
-//TBD
+#### IMU Data Fusion
+We continued our work with IMUs. In order to reach our objective, which is detecting gestures, we need to be able to mesure the angular position of an object. Both accelerometers and gyroscopes present in the IMU allow us to do this individually; however, each one present its problems when estimating an angle.
+
+The idea is then [combining both measures](http://en.wikipedia.org/wiki/Sensor_fusion) to obtain a good estimate. The [Kalman filter](http://en.wikipedia.org/wiki/Kalman_filter) is the ideal solution for this type of problem; nonetheless, it is difficult to understand and to code, and also very demanding in terms of processing power. The Complementary Filter is a simpler solution, which is very easy to implement, demands much less processing power and presents an angle's estimate which is sufficiently accurate for many applications. More details [here](https://github.com/fdmusse/tricot-malin/wiki/IMU#imu-data-fusion).
 
 ####OpenHab
 //TBD
