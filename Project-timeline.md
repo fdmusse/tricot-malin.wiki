@@ -38,7 +38,7 @@ During this week we also discovered **Openhab** (open Home Automation Bus), an o
 #### Schematics
 //TBD
 
-## Week 6
+## Week 6 + 7
 
 #### Soldering session 
 
@@ -46,3 +46,6 @@ After receiving a good part of the components ([IMUs](https://github.com/fdmusse
 
 ![Soldering session](http://i.imgur.com/BLQaNbS.png)
 
+## Week 8
+
+#### ReadBear blue-tooth connection : first tests
