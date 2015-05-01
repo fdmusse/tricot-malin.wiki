@@ -8,20 +8,22 @@ This week we did a brainstorming in order to find out what are the best componen
 * The t-shirt will interact with an intelligent house, by using simple gestures
 * We will be able to measure vital functions (heart beat)
 * T-shirt material is washable
-* T-shirt contains electrostatic material(that will not affect electronic components)
+* T-shirt contains electrostatic material (that will not affect electronic components)
 
 ## Week 3
-As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the openhab runtime core.
+As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the OpenHab runtime core.
 
 #### Some research - _electrocardiogram sensors_
 During this project we will talk a lot about about sensors and other components, but now we will turn our attention to electrocardiogram sensors. We will often refer to them as **ECG sensors**.
 See [here](https://github.com/fdmusse/tricot-malin/wiki/ECG) more details about how ECGs can determine the heart rate and the cardiac rhythm. 
 
-#### Inertial Measurement Unit(IMU)
-//TBD
-//Ajout video avec le cube
+#### Inertial Measurement Unit (IMU)
+We got our first contact with an IMU, even though its model is not the one that will be used in the projects prototype. We connected a breakout board containing the [MPU-6050 IMU](https://github.com/fdmusse/tricot-malin/wiki/IMU#imu-data-fusing) to an [Arduino Uno](http://www.arduino.cc/en/Main/ArduinoBoardUno). Using its serial communication capabilities, we sent the measures of the sensor to a computer, where a program made in [Processing](https://processing.org/) received and processed them. Finally, the board's movement is reproduced through the display of a 3D model.
+
+![](http://i.imgur.com/XaC9nZO.jpg)
 
 ## Week 4
+
 #### Data fusion
 //TBD
 
