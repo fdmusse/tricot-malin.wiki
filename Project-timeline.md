@@ -30,7 +30,8 @@ We continued our work with IMUs. In order to reach our objective, which is detec
 The idea is then [combining both measures](http://en.wikipedia.org/wiki/Sensor_fusion) to obtain a good estimate. The [Kalman filter](http://en.wikipedia.org/wiki/Kalman_filter) is the ideal solution for this type of problem; nonetheless, it is difficult to understand and to code, and also very demanding in terms of processing power. The Complementary Filter is a simpler solution, which is very easy to implement, demands much less processing power and presents an angle's estimate which is sufficiently accurate for many applications. More details [here](https://github.com/fdmusse/tricot-malin/wiki/IMU#imu-data-fusion).
 
 ####OpenHab
-During this week we also discovered **Openhab** (open Home Automation Bus), an open source software that supports a variety of features which allows you to interact and to control all types of smarthouse-gadgets from different suppliers. After its installation we observed that it has a very user-friendly editors that allows you to configure your own runtime, to define your UIs and to implement your own rules. 
+
+During this week we also discovered **Openhab** (open Home Automation Bus), an open source software that supports a variety of features which allows you to interact and to control all types of smarthouse-gadgets from different suppliers. After its installation we observed that it has a very user-friendly (see image below) editors that allows you to configure your own runtime, to define your UIs and to implement your own rules. At the end of the development and of the implementation of the "motion recognition", our t-shirt should be able to "communicate" with an intelligent house, by the use of simple gestures. 
 
 ## Week 5
 
