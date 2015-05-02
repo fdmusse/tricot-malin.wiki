@@ -13,39 +13,45 @@ This week we did a brainstorming in order to find out what are the best componen
 ## Week 3
 As we already ordered most of the components and the materials for the t-shirt, we are ready to start the practice. Meanwhile, we prepared our working environment, installed Android IDE and the OpenHab runtime core.
 
-#### Some research - _electrocardiogram sensors_
+### Some research - _electrocardiogram sensors_
 During this project we will talk a lot about about sensors and other components, but now we will turn our attention to electrocardiogram sensors. We will often refer to them as **ECG sensors**.
 See [here](https://github.com/fdmusse/tricot-malin/wiki/ECG) more details about how ECGs can determine the heart rate and the cardiac rhythm. 
 
-#### Inertial Measurement Unit (IMU)
+### Inertial Measurement Unit (IMU)
 We got our first contact with an IMU, even though its model is not the one that will be used in the projects prototype. We connected a breakout board containing the [MPU-6050 IMU](https://github.com/fdmusse/tricot-malin/wiki/IMU#imu-data-fusing) to an [Arduino Uno](http://www.arduino.cc/en/Main/ArduinoBoardUno). Using its serial communication capabilities, we sent the measures of the sensor to a computer, where a program made in [Processing](https://processing.org/) received and processed them. Finally, the board's movement is reproduced through the display of a 3D model.
 
 ![](http://i.imgur.com/XaC9nZO.jpg)
 
 ## Week 4
 
-#### IMU Data Fusion
+### IMU Data Fusion
 We continued our work with IMUs. In order to reach our objective, which is detecting gestures, we need to be able to mesure the angular position of an object. Both accelerometers and gyroscopes present in the IMU allow us to do this individually; however, each one present its problems when estimating an angle.
 
 The idea is then [combining both measures](http://en.wikipedia.org/wiki/Sensor_fusion) to obtain a good estimate. The [Kalman filter](http://en.wikipedia.org/wiki/Kalman_filter) is the ideal solution for this type of problem; nonetheless, it is difficult to understand and to code, and also very demanding in terms of processing power. The Complementary Filter is a simpler solution, which is very easy to implement, demands much less processing power and presents an angle's estimate which is sufficiently accurate for many applications. More details [here](https://github.com/fdmusse/tricot-malin/wiki/IMU#imu-data-fusion).
 
-####OpenHab
+### OpenHab
 
 During this week we also discovered **Openhab** (open Home Automation Bus), an open source software that supports a variety of features which allows you to interact and to control all types of smarthouse-gadgets from different suppliers. After its installation we observed that it has a very user-friendly (see image below) editors that allows you to configure your own runtime, to define your UIs and to implement your own rules. At the end of the development and of the implementation of the "motion recognition", our t-shirt should be able to "communicate" with an intelligent house, by the use of simple gestures. 
 
 ## Week 5
 
-#### Schematics
+### Schematics
 //TBD
 
-## Week 6 + 7
+## Week 6
 
-#### Soldering session 
+### Soldering session 
 
 After receiving a good part of the components ([IMUs](https://github.com/fdmusse/tricot-malin/wiki/IMU#lsm9ds0-breakout-board), Bluetooth module, FTDI board) for our prototype, we went on to solder the required pins. We also got two [JeeNode v6](http://jeelabs.net/projects/hardware/wiki/JeeNode) boards since they run at the same internal voltage (3.3 V) of the IMUs, contrarily to the other boards we have. We we'll use them temporarily until the LilyPads arrive. They came disassembled, so we had to solder all the boards' components.
 
 ![Soldering session](http://i.imgur.com/BLQaNbS.png)
 
+## Week 7
+
+### Programming the JeeNode
+
+This week, we had a hard time figuring out how to program the JeeNode v6 board. To do it, we need to use an USB to TTL serial adapter (in our case, the BUB II board, which contains a FTDI's FT232R chip), since the JeeNode doesn't have the needed serial to USB capabilities. Since the BUB II is a very flexible and configurable board, we took some time to understand how it works and how should we configure its output and internal voltage to make with work with the JeeNode. We finally managed to make the two work together, and we are now ready to interface it with our IMU and to implement the code which will be present in our prototype.
+
 ## Week 8
 
-#### ReadBear blue-tooth connection : first tests
+### ReadBear Bluetooth connection : first tests
