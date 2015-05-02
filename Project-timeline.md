@@ -50,7 +50,7 @@ After receiving a good part of the components ([IMUs](https://github.com/fdmusse
 
 ### Programming the JeeNode
 
-This week, we had a hard time figuring out how to program the JeeNode v6 board. To do it, we need to use an USB to TTL serial adapter (in our case, the BUB II board, which contains a FTDI's FT232R chip), since the JeeNode doesn't have the needed serial to USB capabilities. Since the BUB II is a very flexible and configurable board, we took some time to understand how it works and how should we configure its output and internal voltage to make with work with the JeeNode. We finally managed to make the two work together, and we are now ready to interface it with our IMU and to implement the code which will be present in our prototype.
+This week, we had a hard time figuring out how to program the [JeeNode v6 board](http://jeelabs.net/projects/hardware/wiki/JeeNode). To do it, we need to use an USB to TTL serial adapter (in our case, the [BUB II board](http://moderndevice.com/product/usb-bub-ii/), which contains a [FTDI's FT232R chip](http://www.ftdichip.com/Products/ICs/FT232R.htm)), since the JeeNode doesn't have the needed serial to USB capabilities. Since the BUB II is a very flexible and configurable board, we took some time to understand how it works and how should we configure its output and internal voltage to make with work with the JeeNode. We finally managed to make the two work together, and we are now ready to interface it with our [[IMU|IMU]] and to implement the code which will be present in our prototype.
 
 ## Week 8
 
