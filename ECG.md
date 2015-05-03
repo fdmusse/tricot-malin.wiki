@@ -27,7 +27,7 @@ For a simple ECG measurement only two electrodes can placed on the patient's che
 ##### ECG sensors and our t-shirt:
 For **Tricot Malin** we chose an ECG sensor proposed by **Plessey Semiconductors**(see image below). This kind of sensors do not require direct contact with the skin, so they can be used through the clothing.
 
-![ECG sensor](https://raw.githubusercontent.com/fdmusse/tricot-malin/master/ecg/ecgSensor.png)
+![ECG sensor](https://raw.githubusercontent.com/fdmusse/tricot-malin/master/img/ecg/ecgSensor.png)
 
 A single electrocardiogram sensor can be able to read the electric potential, but using at least two ECG sensors in a differential mode, will help us to determine the local electric field.  
 
