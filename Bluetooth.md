@@ -17,3 +17,4 @@ The Bluetooth module used in this project is the [RedBearLab's BLE Mini](http://
  * [PyBluez](https://code.google.com/p/pybluez/)
  * [An Introduction to Bluetooth Programming](http://people.csail.mit.edu/albert/bluez-intro/)
  * [Cordova BluetoothSerial](https://github.com/don/BluetoothSerial)
+ * [Bluetooth communication between Arduino and PyBluez](http://stackoverflow.com/questions/15486570/bluetooth-communication-between-arduino-and-pybluez)
