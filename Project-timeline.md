@@ -57,3 +57,8 @@ This week, we had a hard time figuring out how to program the [JeeNode v6 board]
 ### ReadBear Bluetooth connection : first tests
 
 ![](http://i.imgur.com/In3RJnH.jpg)
+
+## Week 9
+### // TBD
+## Week 10
+### Atelier couture
