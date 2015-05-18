@@ -74,10 +74,29 @@ We developed the visualization program for the data received from the IMUs. We u
 
 ### Sewing Session
 
+We sewed some pockets to the t-shirt, where we would put our IMUs and the Bluetooth module. We soldered pins and wires to the lastly received components (buzzer and LEDs).
+
 ### Gesture detection algorithm
+
+We implemented a simple gesture detection algorithm, which detects when we turn our arms by approximately 180 degrees when holding it parallel to the ground.
 
 ### Adding feedback
 
+We integrated a luminous and sonorous feedback to our system. When a gesture is detected, the LEDs of the corresponding arm will shortly turn on and a buzzer attached to the t-shirt will emit a beep. The signals required to do this are sent back by Bluetooth to the microcontroller by the gesture detection program.
+
 ### Integrating everything in the t-shirt
 
+We encountered many problems when integrating all the components to the t-shirt:
+
+* The conductive threads didn't actually conduct current.
+  * *Solution:* using a lot of jumper wires, connected to each other with tape.
+* We can't connect the jumper wires to the LilyPad SimpleSnap.
+  * *Solution:* we used the JeeNode v6 which was used earlier in our project, as it also works internally with 3.3V.
+* The JeeNode doesn't have a battery, and neither do we.
+  * *Solution:* we made all our tests by feeding the JeeNode by USB, with the FTDI adapater.
+* Many wires which we had soldered to our components broke.
+  * *Solution:* resolder them.
+
 ### Preparation for the presentation
+
+We developed a poster, a flyer, and a video for our final presentation.
