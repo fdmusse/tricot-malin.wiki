@@ -64,7 +64,7 @@ We studied the different possibilities for the Bluetooth connection. We connecte
 
 ### Bluetooth connection
 
-The Bluetooth connection was finished, using the HCI protocol. A BLE module connected to the microcontroller sends data to another module connected to the computer.
+The Bluetooth connection was finished, using the HCI protocol. A BLE module connected to the microcontroller sends data to another module connected to the computer. The program that receives and interprets the data coming by Bluetooth was made in Python, using the HCI Library of the BLE Mini. 
 
 ### Data visualization
 
