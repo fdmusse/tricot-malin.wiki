@@ -36,7 +36,7 @@ During this week we also discovered **Openhab** (open Home Automation Bus), an o
 ## Week 5
 
 ### Schematics
-//TBD
+We developed a diagram describing the placement of the desired components in the t-shirt, which can be found [here](https://github.com/fdmusse/tricot-malin/tree/master/img/diagram). A more detailed schematic with the connections between the components used in the final prototype was later developed, and can be found [here](https://github.com/fdmusse/tricot-malin/tree/master/schematic).
 
 ## Week 6
 
@@ -54,11 +54,30 @@ This week, we had a hard time figuring out how to program the [JeeNode v6 board]
 
 ## Week 8
 
-### ReadBear Bluetooth connection : first tests
+### ReadBear Bluetooth connection
 
 ![](http://i.imgur.com/In3RJnH.jpg)
 
+We studied the different possibilities for the Bluetooth connection. We connected the BLE module to an Arduino and then controlled its outputs by pairing the module with our smartphone, which ran a demo application. We also analysed a library that implements the HCI protocol, which enabled us to easily send data from one module to another. Finally, we tried to connect the module directly to our computer's Bluetooth adapter by using the BlueZ, which is the Linux standard Bluetooth module. However, we didn't succeed due to compatibilities problems between the latest version of the library (which supports the BLE technology) and our operating system's version. 
+
 ## Week 9
-### // TBD
+
+### Bluetooth connection
+
+The Bluetooth connection was finished, using the HCI protocol. A BLE module connected to the microcontroller sends data to another module connected to the computer.
+
+### Data visualization
+
+We developed the visualization program for the data received from the IMUs. We used [VPython](http://vpython.org/) (also know as visual) to develop it. Our representation shows the received Euler angles and also displays them in an animated 3D box.
+
 ## Week 10
-### Atelier couture
+
+### Sewing Session
+
+### Gesture detection algorithm
+
+### Adding feedback
+
+### Integrating everything in the t-shirt
+
+### Preparation for the presentation
