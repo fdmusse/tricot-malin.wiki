@@ -99,4 +99,4 @@ We encountered many problems when integrating all the components to the t-shirt:
 
 ### Preparation for the presentation
 
-We developed a poster, a flyer, and a video for our final presentation.
+We developed a poster, a flyer, and a video for our final presentation. They can all be found [here](https://github.com/fdmusse/tricot-malin/wiki/Poster-&-Flyer-&-Video).
